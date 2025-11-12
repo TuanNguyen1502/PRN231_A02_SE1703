@@ -1,0 +1,268 @@
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\appsettings.Development.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\appsettings.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.exe
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.deps.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.runtimeconfig.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.csproj.AssemblyReference.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.AssemblyInfoInputs.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.AssemblyInfo.cs
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.csproj.CoreCompileInputs.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.MvcApplicationPartsAssemblyInfo.cs
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.MvcApplicationPartsAssemblyInfo.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets\msbuild.FUNewsManagementSystem.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets\msbuild.build.FUNewsManagementSystem.API.props
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.FUNewsManagementSystem.API.props
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.FUNewsManagementSystem.API.props
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\scopedcss\bundle\FUNewsManagementSystem.API.styles.css
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsMa.BDE414C5.Up2Date
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\refint\FUNewsManagementSystem.API.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.genruntimeconfig.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\ref\FUNewsManagementSystem.API.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Azure.Core.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Azure.Identity.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.ClientModel.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Repository.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Repository.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Common.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Common.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\appsettings.Development.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\appsettings.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.staticwebassets.endpoints.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.exe
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.deps.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.runtimeconfig.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Azure.Core.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Azure.Identity.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.ClientModel.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Common.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Repository.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Common.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Repository.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.csproj.AssemblyReference.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.AssemblyInfoInputs.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.AssemblyInfo.cs
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.csproj.CoreCompileInputs.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.MvcApplicationPartsAssemblyInfo.cs
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.MvcApplicationPartsAssemblyInfo.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\scopedcss\bundle\FUNewsManagementSystem.API.styles.css
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsMa.BDE414C5.Up2Date
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\refint\FUNewsManagementSystem.API.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.genruntimeconfig.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\ref\FUNewsManagementSystem.API.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\appsettings.Development.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\appsettings.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.staticwebassets.endpoints.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.exe
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.deps.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.runtimeconfig.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.API.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Azure.Core.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Azure.Identity.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.ClientModel.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Memory.Data.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Common.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Repository.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Common.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\bin\Debug\net8.0\FUNewsManagementSystem.Repository.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.csproj.AssemblyReference.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.AssemblyInfoInputs.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.AssemblyInfo.cs
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.csproj.CoreCompileInputs.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.MvcApplicationPartsAssemblyInfo.cs
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.MvcApplicationPartsAssemblyInfo.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\scopedcss\bundle\FUNewsManagementSystem.API.styles.css
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsMa.BDE414C5.Up2Date
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\refint\FUNewsManagementSystem.API.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\FUNewsManagementSystem.API.genruntimeconfig.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.API\obj\Debug\net8.0\ref\FUNewsManagementSystem.API.dll

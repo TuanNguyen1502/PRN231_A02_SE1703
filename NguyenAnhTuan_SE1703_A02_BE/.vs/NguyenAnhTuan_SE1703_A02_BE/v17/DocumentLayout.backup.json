@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53169108-D7B2-4A4C-AF8A-69DF37675535}|FUNewsManagementSystem.Service\\FUNewsManagementSystem.Service.csproj|d:\\school\\prn232\\assignment02\\nguyenanhtuan_se1703_a02_be\\funewsmanagementsystem.service\\services\\systemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53169108-D7B2-4A4C-AF8A-69DF37675535}|FUNewsManagementSystem.Service\\FUNewsManagementSystem.Service.csproj|solutionrelative:funewsmanagementsystem.service\\services\\systemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53169108-D7B2-4A4C-AF8A-69DF37675535}|FUNewsManagementSystem.Service\\FUNewsManagementSystem.Service.csproj|d:\\school\\prn232\\assignment02\\nguyenanhtuan_se1703_a02_be\\funewsmanagementsystem.service\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53169108-D7B2-4A4C-AF8A-69DF37675535}|FUNewsManagementSystem.Service\\FUNewsManagementSystem.Service.csproj|solutionrelative:funewsmanagementsystem.service\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53169108-D7B2-4A4C-AF8A-69DF37675535}|FUNewsManagementSystem.Service\\FUNewsManagementSystem.Service.csproj|d:\\school\\prn232\\assignment02\\nguyenanhtuan_se1703_a02_be\\funewsmanagementsystem.service\\services\\newsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53169108-D7B2-4A4C-AF8A-69DF37675535}|FUNewsManagementSystem.Service\\FUNewsManagementSystem.Service.csproj|solutionrelative:funewsmanagementsystem.service\\services\\newsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 301,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewsArticleService.cs",
+              "DocumentMoniker": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\FUNewsManagementSystem.Service\\Services\\NewsArticleService.cs",
+              "RelativeDocumentMoniker": "FUNewsManagementSystem.Service\\Services\\NewsArticleService.cs",
+              "ToolTip": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\FUNewsManagementSystem.Service\\Services\\NewsArticleService.cs",
+              "RelativeToolTip": "FUNewsManagementSystem.Service\\Services\\NewsArticleService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAI4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:20:27.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\FUNewsManagementSystem.Service\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "FUNewsManagementSystem.Service\\Services\\PasswordHasher.cs",
+              "ToolTip": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\FUNewsManagementSystem.Service\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "FUNewsManagementSystem.Service\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:20:25.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SystemAccountService.cs",
+              "DocumentMoniker": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\FUNewsManagementSystem.Service\\Services\\SystemAccountService.cs",
+              "RelativeDocumentMoniker": "FUNewsManagementSystem.Service\\Services\\SystemAccountService.cs",
+              "ToolTip": "D:\\School\\PRN232\\Assignment02\\NguyenAnhTuan_SE1703_A02_BE\\FUNewsManagementSystem.Service\\Services\\SystemAccountService.cs",
+              "RelativeToolTip": "FUNewsManagementSystem.Service\\Services\\SystemAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:19:57.576Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.deps.json
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Repository.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Repository.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.csproj.AssemblyReference.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.AssemblyInfoInputs.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.AssemblyInfo.cs
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.csproj.CoreCompileInputs.cache
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsMa.D9B8B2F3.Up2Date
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\refint\FUNewsManagementSystem.Service.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\ref\FUNewsManagementSystem.Service.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Common.dll
+D:\FPT_term\Chuyên ngành 9\PRN232\asm\asm2\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Common.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.deps.json
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Common.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Repository.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Common.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Repository.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.csproj.AssemblyReference.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.AssemblyInfoInputs.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.AssemblyInfo.cs
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.csproj.CoreCompileInputs.cache
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsMa.D9B8B2F3.Up2Date
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\refint\FUNewsManagementSystem.Service.dll
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\Downloads\TruongLeMinhNghia_SE1703_A02_BE\TruongLeMinhNghia_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\ref\FUNewsManagementSystem.Service.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.deps.json
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Common.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Repository.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Common.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\bin\Debug\net8.0\FUNewsManagementSystem.Repository.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.csproj.AssemblyReference.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.AssemblyInfoInputs.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.AssemblyInfo.cs
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.csproj.CoreCompileInputs.cache
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsMa.D9B8B2F3.Up2Date
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\refint\FUNewsManagementSystem.Service.dll
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\FUNewsManagementSystem.Service.pdb
+D:\School\PRN232\Assignment02\NguyenAnhTuan_SE1703_A02_BE\FUNewsManagementSystem.Service\obj\Debug\net8.0\ref\FUNewsManagementSystem.Service.dll
